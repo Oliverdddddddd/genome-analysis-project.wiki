@@ -6,14 +6,26 @@ The goal of the project is to analyze the sequence of the Durian according to th
 Below the checkpoints that will be followed during the project are presented. From the start of this project plan, to the end of the presentation of the project.
 
 29/3: Project plan
+
 14/4: Compulsory computer lab, finished organizing repository + started running software
+
 19/4: Genome assembly
+
 28/4: RNA mapping
+
 11/5: Annotation + finished with running softwares
+
 13/5: Compulsory computer lab, be as finished as possible
+
 18/5: Hand in presentation + GitHub
+
 24/5: Give the presentation
 
 ***
 ***Data Management***
-Two major sets of data will be used in this analysis: PacBio and Illumina reads of genomic DNA extracted from the stalk of the durian, and Illumina reads of transcriptome RNA extracted from fruit arils.
+Two major sets of data will be used in this analysis: PacBio and Illumina read of genomic DNA extracted from the stalk of the durian, and Illumina reads of transcriptome RNA extracted from fruit arils.
+
+
+Keeping the metadata: Storing the metadata, using a spreadsheet like Excel. Organizing working directory: Data and code should be separated; keep data files with unique and informative names; generate folders or file names that start with a number; data files, especially big data files, should be compressed. All code written for this project will be hosted on GitHub.
+
+
