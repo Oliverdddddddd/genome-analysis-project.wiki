@@ -43,10 +43,20 @@ The structure of the working field should be like this.
 2. Illumina read quality control with FASTQC
 3. Preprocessing of RNA data with Trimmomatic
 4. Quality assessment of genome assembly with QUAST 
-5. Compare assembly to the original study with MUMmerplot/Cnuplot(locallly)
+5. Compare assembly to the original study with MUMmerplot/Cnuplot(locally)
 6. Align short reads to assembly with BWA
 7. Correct assembly using short read alignment with Pilon
 8. Assembly comparison corrected-uncorrected-article
+
+> Transcriptome assembly, annotation
+1. Align RNA data to the assembled genome using Tophat
+2. Transcriptome assembly in Trinity (separate job, can be run parallelly
+3. Structural annotation with Maker2 (Time Consuming)
+4. Functional annotation with eggNOGmapper
+
+> Differential expression analysis
+1. Read counting with HTSeq (Time Consuming)
+2. Differential expression analysis with DESeq2
 
 
 
