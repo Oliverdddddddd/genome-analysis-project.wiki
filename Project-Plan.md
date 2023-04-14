@@ -38,3 +38,15 @@ The structure of the working field should be like this.
 ![image](https://user-images.githubusercontent.com/35134117/231912142-924862d8-2cbb-4fb6-8bf0-daab61833267.png)
 
 ***Software for each analysis***
+> Genome assembly
+1. Genome assembly with Canu (Time Consuming)
+2. Illumina read quality control with FASTQC
+3. Preprocessing of RNA data with Trimmomatic
+4. Quality assessment of genome assembly with QUAST 
+5. Compare assembly to the original study with MUMmerplot/Cnuplot(locallly)
+6. Align short reads to assembly with BWA
+7. Correct assembly using short read alignment with Pilon
+8. Assembly comparison corrected-uncorrected-article
+
+
+
