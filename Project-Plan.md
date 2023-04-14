@@ -5,9 +5,9 @@ The goal of the project is to analyze the sequence of the Durian according to th
 ***Checkpoints Timeline***
 Below the checkpoints that will be followed during the project are presented. From the start of this project plan, to the end of the presentation of the project.
 
-29/3: Project plan
+29/3: Project plan 
 
-14/4: Compulsory computer lab, finished organizing repository + started running software
+14/4: Compulsory computer lab
 
 19/4: Genome assembly
 
@@ -15,7 +15,7 @@ Below the checkpoints that will be followed during the project are presented. Fr
 
 11/5: Annotation + finished with running softwares
 
-13/5: Compulsory computer lab, be as finished as possible
+13/5: Compulsory computer lab
 
 18/5: Hand in presentation + GitHub
 
@@ -23,10 +23,16 @@ Below the checkpoints that will be followed during the project are presented. Fr
 
 ***
 ***Data Management***
+All the data can be found in the Sequence Read Archive (https://www.ncbi.nlm.nih.gov/sra/). 
+
 Two major sets of data will be used in this analysis: PacBio and Illumina read of genomic DNA extracted from the stalk of the durian, and Illumina reads of transcriptome RNA extracted from fruit arils.
 
 
 Keeping the metadata: Storing the metadata, using a spreadsheet like Excel. Organizing working directory: Data and code should be separated; keep data files with unique and informative names; generate folders or file names that start with a number; data files, especially big data files, should be compressed. All code written for this project will be hosted on GitHub.
+
+The structure of the working field should be like this.
+![Screenshot from 2023-04-14 02-52-53](https://user-images.githubusercontent.com/35134117/231913732-6068527d-6f3d-4b53-918d-a1d46c7f61a9.png)
+
 
 ***Pipeline***
 ![image](https://user-images.githubusercontent.com/35134117/231912142-924862d8-2cbb-4fb6-8bf0-daab61833267.png)
