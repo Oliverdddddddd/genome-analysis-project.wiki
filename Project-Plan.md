@@ -31,3 +31,4 @@ Keeping the metadata: Storing the metadata, using a spreadsheet like Excel. Orga
 ***Pipeline***
 ![image](https://user-images.githubusercontent.com/35134117/231912142-924862d8-2cbb-4fb6-8bf0-daab61833267.png)
 
+***Software for each analysis***
